@@ -27,6 +27,7 @@ in
       coreutils
       cachix
       dig
+      ethtool
       file
       wget
       git
