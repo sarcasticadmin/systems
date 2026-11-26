@@ -92,6 +92,8 @@ in
       strace
       tailscale
       twingate
+      nix-init
+      nixfmt # nixfmt to align with RFC
       #vagrant  # broken as of 24.11
       pkgs-unstable.beeper
       pkgs-unstable.signal-desktop
