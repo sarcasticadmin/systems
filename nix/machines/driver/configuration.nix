@@ -59,13 +59,6 @@ in
   services.printing.enable = true;
   services.printing.drivers = [ pkgs.gutenprint ];
 
-  services.pulseaudio.enable = false;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    pulse.enable = true;
-  };
-
   users.groups.plugdev = { };
 
   # List packages installed in system profile. To search, run:
@@ -74,7 +67,6 @@ in
     systemPackages = with pkgs; [
       awscli2
       cntr
-      direnv
       element-desktop
       pkgs-unstable.freetube
       gh
@@ -92,11 +84,12 @@ in
       strace
       tailscale
       twingate
+      nix-init
+      nixfmt # nixfmt to align with RFC
       #vagrant  # broken as of 24.11
       pkgs-unstable.beeper
       pkgs-unstable.signal-desktop
       pkgs-unstable.prusa-slicer
-      pavucontrol
       openscad
       pulsemixer
       isync #mbsync
@@ -121,6 +114,8 @@ in
       # adding extra keys from _common/users.nix
       openssh.authorizedKeys.keys = [ "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEJ4EITcSl4uGLHg7MGsQg/CaT4+jWfOBfp56xeyRcUnXYPslpATZlkMxfLTetdxi44VdjSl/i96ptofryCf4jQ=" ];
   };
+
+  programs.direnv.enable = true;
 
   services.udev.packages = with pkgs; [
     pkgs-unstable.cc-tool # TI CC Debugger
@@ -271,6 +266,7 @@ in
   };
 
   sarcasticadmin = {
+    audio.enable = true;
     mynvim.enable = true;
     base.enable = true;
     users.rherna.enable = true;

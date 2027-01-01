@@ -27,6 +27,7 @@ in
       coreutils
       cachix
       dig
+      ethtool
       file
       wget
       git
@@ -34,7 +35,6 @@ in
       gptfdisk #sgdisk, sfdisk, etc.
       ldns
       tmux
-      silver-searcher
       stow
       gnumake
       jq

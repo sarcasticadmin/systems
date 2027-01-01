@@ -52,6 +52,7 @@ in
       mpv
       xournalpp # pdf annotations
       xmodmap # util for modding keymaps and pointer button mappings in Xorg
+      pavucontrol
     ];
 
     programs.firefox = {
