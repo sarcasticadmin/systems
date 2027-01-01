@@ -59,13 +59,6 @@ in
   services.printing.enable = true;
   services.printing.drivers = [ pkgs.gutenprint ];
 
-  services.pulseaudio.enable = false;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    pulse.enable = true;
-  };
-
   users.groups.plugdev = { };
 
   # List packages installed in system profile. To search, run:
@@ -98,7 +91,6 @@ in
       pkgs-unstable.beeper
       pkgs-unstable.signal-desktop
       pkgs-unstable.prusa-slicer
-      pavucontrol
       openscad
       pulsemixer
       isync #mbsync
@@ -273,6 +265,7 @@ in
   };
 
   sarcasticadmin = {
+    audio.enable = true;
     mynvim.enable = true;
     base.enable = true;
     users.rherna.enable = true;
