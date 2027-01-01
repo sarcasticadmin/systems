@@ -35,7 +35,6 @@ in
       gptfdisk #sgdisk, sfdisk, etc.
       ldns
       tmux
-      silver-searcher
       stow
       gnumake
       jq
