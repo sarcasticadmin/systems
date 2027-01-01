@@ -67,7 +67,6 @@ in
     systemPackages = with pkgs; [
       awscli2
       cntr
-      direnv
       element-desktop
       pkgs-unstable.freetube
       gh
@@ -115,6 +114,8 @@ in
       # adding extra keys from _common/users.nix
       openssh.authorizedKeys.keys = [ "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEJ4EITcSl4uGLHg7MGsQg/CaT4+jWfOBfp56xeyRcUnXYPslpATZlkMxfLTetdxi44VdjSl/i96ptofryCf4jQ=" ];
   };
+
+  programs.direnv.enable = true;
 
   services.udev.packages = with pkgs; [
     pkgs-unstable.cc-tool # TI CC Debugger
